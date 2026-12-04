@@ -1,0 +1,7 @@
+{
+  "name": "ufsc-show-do-milhao",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
